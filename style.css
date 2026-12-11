@@ -184,6 +184,21 @@ footer {
     border-top: 1px solid #e2e8f0;
 }
 
+/* 404 Page */
+.container.error-page {
+    max-width: 680px;
+    grid-template-columns: minmax(0, 1fr);
+}
+
+.error-page h1 {
+    color: #17263b;
+    margin-bottom: 8px;
+}
+
+.error-page section a {
+    text-decoration: underline;
+}
+
 /* Responsive Design */
 @media (max-width: 768px) {
     nav {
