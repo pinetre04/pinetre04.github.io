@@ -179,7 +179,7 @@ section p {
 footer {
     padding: 25px;
     text-align: center;
-    color: #64748b;
+    color: #475569;
     font-size: 13px;
     border-top: 1px solid #e2e8f0;
 }
@@ -225,5 +225,12 @@ footer {
 
     .project {
         padding: 16px;
+    }
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
     }
 }
